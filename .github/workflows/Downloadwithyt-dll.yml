@@ -1,6 +1,14 @@
 name: Downloadwithyt-dll
 
 on:
+  workflow_dispatch:
+    inputs:
+      
+      url:
+        description: 'URL to visit'
+        required: true
+        type: string
+
   push:
     branches:
       - "**"
