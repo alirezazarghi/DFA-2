@@ -1,4 +1,4 @@
-name: Download with yt-dlp & Save to Repo
+name: dyt
 
 on:
   push:
